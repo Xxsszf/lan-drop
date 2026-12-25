@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 服务运行数据与日志
+server/node_modules/
+server/data/
+server/*.log
+server/*.pid
+server/*.lock
+*.log
+
+# 桌面入口的本地打包产物
+desktop/build/
+desktop/dist/
+
+# Android 本地构建产物和签名材料，绝不入库
+android/build/
+android/signing/
+android/*.apk
+*.apk
+*.p12
+*.secret

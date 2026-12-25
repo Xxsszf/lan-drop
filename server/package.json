@@ -1,0 +1,12 @@
+{
+  "name": "lan-drop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "局域网快传：同一 Wi-Fi 下电脑与手机互传文件、图片和文字，零依赖 Node.js 服务。",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
